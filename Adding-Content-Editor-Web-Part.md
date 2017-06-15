@@ -1,5 +1,5 @@
 1. Create a new html file in the assets folder.
-2. Open web page that you need to add the web part to.
+2. Open the web page that you need to add the web part to.
 3. Click on the settings button (must be gear in the top right corner of the page by default).
 4. Select "Edit page" in a drop down menu.
 5. Choose "Insert" tab on the ribbon
