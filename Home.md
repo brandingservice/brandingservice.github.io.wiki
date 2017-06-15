@@ -4,4 +4,5 @@ Welcome to the brandingservice wiki!
 
 ## Tiles web part
 
-## Custom content web part
+## Content Editor Web Part
+to add this web part, follow the [[instruction|Adding Content Editor Web Part]]
