@@ -2,7 +2,7 @@
 
 1. Get your own project environment: [[Getting New Environment]].
 
-2. Changing master page or/and asset files.
+2. Change master page or/and asset files: [[Editing Master Pages and Assets]].
 
 3. Add web pages: [[Adding Web Pages]].
 
