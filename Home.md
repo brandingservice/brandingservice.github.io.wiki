@@ -1,6 +1,10 @@
 Welcome to the brandingservice wiki!
 
-# Adding web parts on the page
+How to get new environment for your project:
+[Getting New Environment]
+
+How to add web parts:
+[Adding Web Parts on a Page]
 
 ## Tiles web part
 
