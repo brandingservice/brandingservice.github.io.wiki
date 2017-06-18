@@ -1,14 +1,11 @@
 ### Use these branding services to develop look and feel like a pro
 
-1. Get your own project environment:
-[[Getting New Environment]]
+1. Get your own project environment: [[Getting New Environment]].
 
 2. Changing master page or/and asset files.
 
-3. Add web pages
-[[Adding Web Pages]]
+3. Add web pages: [[Adding Web Pages]].
 
-4. Add web parts
-[[Adding Web Parts on a Page]]
+4. Add web parts: [[Adding Web Parts on a Page]].
 
-5. Package what you developed
+5. Package what you developed: [[Packaging Look And Feel]].
