@@ -1,12 +1,11 @@
 First, you need to figure out what kind of web part you need.
 
 ### Tiles web part
-
+This chapter is under construction
 
 ### Content Editor Web Part
 This web part simply shows static HTML that you put in it.
-
-
+![cewp](https://user-images.githubusercontent.com/11289124/27263178-d88961f6-546c-11e7-937c-4ae70e351a78.PNG)
 
 Use this web part when:
 * You need web part with static content, not server- or client-code driven.
