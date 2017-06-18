@@ -1,8 +1,14 @@
-Welcome to the brandingservice wiki!
+### Use these branding services to develop look and feel like a pro
 
-How to get new environment for your project:
+1. Get your own project environment:
 [[Getting New Environment]]
 
-How to add web parts:
+2. Changing master page or/and asset files.
+
+3. Add web pages
+[[Adding Web Pages]]
+
+4. Add web parts
 [[Adding Web Parts on a Page]]
 
+5. Package what you developed
