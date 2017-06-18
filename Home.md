@@ -8,4 +8,6 @@
 
 4. Add web parts: [[Adding Web Parts on a Page]].
 
-5. Package what you developed: [[Packaging Look And Feel]].
+5. Test your changes through these cases: [[Testing Look and Feel]].
+
+6. Package what you developed: [[Packaging Look and Feel]].
