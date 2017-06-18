@@ -1,6 +1,6 @@
 First, you need to figure out what kind of web part you need.
 
-### Tiles web part
+### Tiles Web Part
 This chapter is under construction
 
 ### Content Editor Web Part
