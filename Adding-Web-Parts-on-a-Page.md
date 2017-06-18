@@ -2,6 +2,7 @@ This article is under development.
 First, you need to figure out what kind of web part you need.
 
 ### Tiles Web Part
+![tiles](https://user-images.githubusercontent.com/11289124/27264753-6a26ac9c-548e-11e7-9141-f4323169887e.PNG)
 This chapter is under construction
 
 ### Content Editor Web Part
