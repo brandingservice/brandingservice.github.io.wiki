@@ -3,4 +3,5 @@ There are at least three methods of editing elements of your branding project:
 2. [[Using File Synchronization|Edit Branding Elements through OneDrive Synchronization]]
 3. [[Opening asset folder in explorer view|Edit Branding Elements in Explorer View]]
 
-Next step: [[Testing]]
+### Next steps:
+[[Testing]]
