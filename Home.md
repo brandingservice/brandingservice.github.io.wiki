@@ -4,9 +4,9 @@
 
 2. Change master page or/and asset files: [[Editing Master Pages and Assets]].
 
-3. Add web pages: [[Adding Web Pages]].
+3. Add web pages: [[Adding Web Pages]] (Optionally).
 
-4. Add web parts: [[Adding Web Parts on a Page]].
+4. Add web parts: [[Adding Web Parts on a Page]] (Optionally).
 
 5. Test your changes through these cases: [[Testing Look and Feel]].
 
