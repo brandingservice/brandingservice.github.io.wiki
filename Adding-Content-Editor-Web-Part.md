@@ -1,3 +1,9 @@
+When to use it:
+* You need web part with static content, not server- or client-code driven.
+* Web part should be editable by content master of the web site.
+* There is no standard web part you can use and you want to mockup HTML.
+
+Instruction
 1. Create a new html file in the assets folder.
 2. Open the web page that you need to add the web part to.
 3. Click on the settings button (must be gear in the top right corner of the page by default).
