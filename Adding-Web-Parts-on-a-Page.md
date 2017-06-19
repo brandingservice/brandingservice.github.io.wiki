@@ -1,8 +1,10 @@
 This article is under development.
 ### When to add a web part
 Sometimes you want to add content block or applet that should be displayed on the content area of the page:
+![webparts](https://user-images.githubusercontent.com/11289124/27305973-82a1a218-554c-11e7-98fa-dc69c5599ce9.png)
+In that case, probably you need to add a web part page.
 
-First, you need to figure out what kind of web part you need. Then follow the instruction corresponding to the selected one.
+First, you need to figure out what kind of web part will be appropriate for your task. Then follow the instruction corresponding to the selected one.
 
 ### Tiles Web Part
 ![tiles](https://user-images.githubusercontent.com/11289124/27264753-6a26ac9c-548e-11e7-9141-f4323169887e.PNG)
