@@ -1,4 +1,7 @@
 This article is under development.
+### When to add a web part
+Sometimes you want to add content block or applet that should be displayed on the content area of the page:
+
 First, you need to figure out what kind of web part you need. Then follow the instruction corresponding to the selected one.
 
 ### Tiles Web Part
