@@ -1,12 +1,12 @@
 This article is under development.
-First, you need to figure out what kind of web part you need.
+First, you need to figure out what kind of web part you need. Then follow the instruction corresponding to the selected one.
 
 ### Tiles Web Part
 ![tiles](https://user-images.githubusercontent.com/11289124/27264753-6a26ac9c-548e-11e7-9141-f4323169887e.PNG)
 This chapter is under construction
 
 ### Content Editor Web Part
-This web part simply shows static HTML that you put in it.
+This web part simply shows a static layout that you put in it.
 ![cewp](https://user-images.githubusercontent.com/11289124/27263178-d88961f6-546c-11e7-937c-4ae70e351a78.PNG)
 
 Use this web part when:
