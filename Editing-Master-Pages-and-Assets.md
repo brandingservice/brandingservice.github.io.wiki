@@ -4,4 +4,4 @@ There are at least three methods of editing elements of your branding project:
 3. [[Opening asset folder in explorer view|Edit Branding Elements in Explorer View]]
 
 ### Next steps:
-[[Testing]]
+[[Testing Look and Feel]]
