@@ -6,4 +6,5 @@ If you need an environment for a new project, take following steps:
 3. Open the web sites in browser and discover what is prepared for you.
 ![brandingserviceportal](https://user-images.githubusercontent.com/11289124/27264371-944c9012-5485-11e7-855f-b24c30989513.PNG)
 ### Next steps
+As soon as you have got a new environment, get on with real development:
 [[Editing Master Pages and Assets]]
