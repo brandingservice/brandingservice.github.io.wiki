@@ -17,4 +17,5 @@
 12. Enter the URL of the html file that you created in the beginning.
 13. Click "Ok" button the web part properties panel.
 14. Click "Save" on the ribbon to finish adding a web part.
-### [[Add another web part|Add New Web Part]]
+### Add another web part
+[[Adding Web Parts on a Page]]
