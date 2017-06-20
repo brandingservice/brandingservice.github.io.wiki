@@ -1,2 +1,2 @@
-Status bar
-Notification
+* Status bar
+* Notification
