@@ -36,3 +36,6 @@ Try to switch from Browse to any other tab and back
 
 #treeview
 
+#site settings
+
+#change look and feel
