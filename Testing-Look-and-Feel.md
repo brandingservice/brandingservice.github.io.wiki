@@ -39,3 +39,7 @@ Try to switch from Browse to any other tab and back
 #site settings
 
 #change look and feel
+
+#Page with long vertical content
+
+#Page with long horizontal content
