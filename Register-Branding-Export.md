@@ -6,7 +6,7 @@ Follow this instruction to obtain the installation package with artefacts that y
 
 2. On this page, optionally you can add description of the version you are need to export using the version list:
 
-![image](https://user-images.githubusercontent.com/11289124/27521602-9fba8c68-5a27-11e7-9c17-1856606947d5.png)
+![image](https://user-images.githubusercontent.com/11289124/27561018-1e4285de-5acf-11e7-9dac-ea6029b287a5.png)
 
 3. Then click "Package" and confirm the order clicking "Save" button in the dialog:
 
