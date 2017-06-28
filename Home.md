@@ -14,3 +14,5 @@
 
 
 [[Branding Additional Elements]]
+
+If you noticed any mistake in our documentation, look if it's already registered in [Issues](https://github.com/brandingservice/brandingservice.github.io/issues). If it's not - it would be really appreciated if you could contribute by registering and letting us know about the problem. Thank you in advance!
