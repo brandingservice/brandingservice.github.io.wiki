@@ -1,4 +1,4 @@
-### Use these branding services to develop look and feel like a pro
+### Use our branding services to develop look and feel like a pro
 
 1. Get your own project environment: [[Getting New Environment]].
 
