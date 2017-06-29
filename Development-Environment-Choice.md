@@ -12,3 +12,4 @@ Ideally, any system, regardless of whether it is a collaboration portal or custo
 ### Build a Development Environment by Your Own
 Another approach is to take the responsibility for your development environment on yourself and find a few virtual servers, install appropriate version of the SharePoint, configure it as a farm and so on. This approach is quite popular nowadays and it might be the most complex one for you. Perhaps that is why you can find countless articles in the internet describing this process, one of which is published by Microsoft: https://dev.office.com/sharepoint/docs/general-development/set-up-a-general-development-environment-for-sharepoint. However, overall cost of owning such a server will be considerable taking into account renting Azure machine, your labor to install and sustain it, working with different combinations of languages and SharePoint versions, etc.
 ### Rent Hosted SharePoint Sites
+[[Adding Content Editor Web Part]]
