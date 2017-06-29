@@ -13,7 +13,7 @@ Try to switch from Browse to any other tab and back
 * [[search box|Search Box Testing]]
 * different types of page
 * common pages
-+ list form
+ * list form
 + [[search centers|Search Center Pages Testing]]
 + blog
 + site settings page
