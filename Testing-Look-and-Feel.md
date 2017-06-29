@@ -7,7 +7,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 * [[personal menu|Personal Menu Testing]]
 * [[page editing mode|Page Editing Mode Testing]]
 * [[focus on content mode|Focus on Content Mode Testing]]
-* global menu drop down
+* [[global menu|Global Menu Testing]]
 * [[search box|Search Box Testing]]
 * [[search centers|Search Center Pages Testing]]
 
