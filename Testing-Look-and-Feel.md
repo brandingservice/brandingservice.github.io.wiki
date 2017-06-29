@@ -1,11 +1,11 @@
 Of course there can be no comprehensive guide for branding testing since set of elements varies per system. However, after overall look at the result you got and after verifying that certain pages look like they should, you may want to check that standard SharePoint elements were not affected by your customizations.
 Here is the list of what usually forgotten to verify before developers commit their code. There is not specific sequence of testing your branding so feel free to apply following tests in any order:
-* [[site settings popup menu|Site Settings Popup Menu Testing]]
-* [[help popup menu|Help Popup Menu Testing]]
-* [[personal menu|Personal Menu Testing]]
-* [[page editing mode|Page Editing Mode Testing]]
-* [[focus on content mode|Focus on Content Mode Testing]]
-* switching ribbon tabs
++ [[site settings popup menu|Site Settings Popup Menu Testing]]
++ [[help popup menu|Help Popup Menu Testing]]
++ [[personal menu|Personal Menu Testing]]
++ [[page editing mode|Page Editing Mode Testing]]
++ [[focus on content mode|Focus on Content Mode Testing]]
++ switching ribbon tabs
 
 Try to switch from Browse to any other tab and back
 
