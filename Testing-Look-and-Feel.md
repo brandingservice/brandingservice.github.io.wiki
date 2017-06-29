@@ -1,11 +1,10 @@
 This article is under development.
 
+There is not specific sequence of testing your branding so feel free to apply following tests in any order.
 
-#searchbox
-
-#search site
-    homepage
-    results
+* Testing your design against brand guideline: obtain a branding guideline of the customer and check if your layout does not contradict to it's statements.
+* [[search box|Search Box Testing]]
+* [[search site|Search Site Pages Testing]]
 
 #global menu drop down
 
