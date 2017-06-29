@@ -1,1 +1,1 @@
-This article is in development. Come again soon to discover more. Meanwhile, please consider other [[packaging options|Packaging Look and Feel]].
+This article is in development. Come again soon to discover more. Meanwhile, please consider other [[packaging options|Packaging Look and Feel]] or learn the [[overall workflow of branding|Home]].
