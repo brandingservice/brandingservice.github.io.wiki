@@ -12,13 +12,11 @@ Using this button user can choose appropriate search scope:
 ![image](https://user-images.githubusercontent.com/11289124/27691336-63c413ec-5cec-11e7-91b6-a563d4b1869e.png)
 
 #### Search Box without Drop Down Menu
-This kind of behavior assumes that 
+This kind of behavior assumes that search box only shows the text edit box and search running button:
+![image](https://user-images.githubusercontent.com/11289124/27692164-ae5c2c44-5cee-11e7-8cc6-c7d6268b917b.png)
+
 
 #### Search Box Settings
 In order to setup this behavior go to Site Settings > Search Settings and select the option you need to test:
-
-![image](https://user-images.githubusercontent.com/11289124/27691505-e492610e-5cec-11e7-9e9e-419f1dfc7602.png)
-![image](https://user-images.githubusercontent.com/11289124/27691336-63c413ec-5cec-11e7-91b6-a563d4b1869e.png)
-![image](https://user-images.githubusercontent.com/11289124/27689789-05a3c5ae-5ce8-11e7-9e69-bc4bf4df9f81.png)
 ![image](https://user-images.githubusercontent.com/11289124/27691242-2337d23c-5cec-11e7-8d87-78de60402ece.png)
 
