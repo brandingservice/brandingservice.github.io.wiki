@@ -42,9 +42,11 @@ Try to switch from Browse to any other tab and back
 
 #Page with long vertical content
 
-# extreme testing
+# Extreme Testing
 ## Page with long horizontal content
 ## Page with deep nesting, long breadcrumb
 ## Page with long quicklaunch
 ## Page with different language texts
 
+# Next Steps
+After you have verified a desirable level of branding you can package it and deliver to your customer or deploy on stage or production environment.
