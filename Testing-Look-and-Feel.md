@@ -13,35 +13,30 @@ Try to switch from Browse to any other tab and back
 * [[search box|Search Box Testing]]
 * different types of page
 * common pages
+  * list view
   * list form
   * [[search centers|Search Center Pages Testing]]
-+ blog
-+ site settings page
-+ calendar view
-+ task list
-+ discussions list
+  * blog
+  * site settings page
+  * calendar view
+  * task list
+  * discussions list
 * common web parts
-** news web part
+  * news web part
+* dialogs
+* relatively rarely used pages
+  * list views with metadata filtration
+  * list views with tree view
+  * change look and feel
 
 
-
-
-#metadata filtration
-
-#treeview
-
-#dialogs
-
-#change look and feel
-
-#Page with long vertical content
-
-# Extreme Testing
-## Page with long horizontal content
-## Page with deep nesting, long breadcrumb
-## Page with long quicklaunch
-## Page with different language texts
-## Page with short content
+* Extreme Testing Scenarios
+  * Page with long vertical content
+  * Page with long horizontal content
+  * Page with deep nesting, long breadcrumb
+  * Page with long quicklaunch
+  * Page with different language texts
+  * Page with short content
 
 # Next Steps
 After you have verified a desirable level of branding you can [[package it|Packaging Look and Feel]] and deliver to your customer or deploy on stage or production environment.
