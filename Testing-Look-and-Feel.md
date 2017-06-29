@@ -7,32 +7,24 @@ Here is the list of what usually forgotten to verify before developers commit th
 * [[personal menu|Personal Menu Testing]]
 * [[page editing mode|Page Editing Mode Testing]]
 * [[focus on content mode|Focus on Content Mode Testing]]
+* switching ribbon tabs
+Try to switch from Browse to any other tab and back
 * [[global menu|Global Menu Testing]]
 * [[search box|Search Box Testing]]
-* [[search centers|Search Center Pages Testing]]
+* different types of page
+* common pages
+** list form
+** [[search centers|Search Center Pages Testing]]
+** blog
+** site settings page
+** calendar view
+** task list
+** discussions list
+* common web parts
+** news web part
 
-#list form
 
-#blog
 
-#news web part
-
-#documents web part
-
-#switching ribbon tabs
-Try to switch from Browse to any other tab and back
-
-#user drop down
-
-#settings drop down
-
-#site settings page
-
-#calendar view
-
-#discussions list
-
-#task list
 
 #metadata filtration
 
