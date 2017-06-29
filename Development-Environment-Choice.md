@@ -6,7 +6,7 @@ Here are some factors should be considered in terms of the aforementioned challe
 3. Page content: not only does customer expect branding of standard SharePoint overall style but they can often expect you styling internal content of pages and web parts. It might be good idea to check what content customer demands to be styled and copy it to your site.
 
 There are different options to consider before you start branding development.
-
+The disadvantage of this solution is that it won't be possible to install any farm solution onto provided site, so if customer wants you to style one of web parts that belong to farm solution, you will have to [[mock them]] on your sandbox page.
 ### Requesting from Customer or Project Manager
 Ideally, any system, regardless of whether it is a collaboration portal or customer interaction management system, should have a procedure for establishing development environment. This is rarely the case from my experience, but it might be worthwhile asking customer or a project manager if it is possible to create a copy of the system where you can carry out your development and debugging activity.
 ### Build a Development Environment by Your Own
