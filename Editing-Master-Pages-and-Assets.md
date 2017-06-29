@@ -5,7 +5,7 @@ Make sure you read this guide after following steps are done:
 Depending on your customer demands and your skills you can use following approaches:
 1. CSS styling.
 2. JS + CSS styling.
-3. Changing master page + CSS styling.
+3. [[Customizing Master Page & CSS]].
 
 There are at least three methods of editing elements (files) of your branding project:
 1. [[Using SharePoint Designer|Edit Branding Elements via SharePoint Designer]]
