@@ -19,3 +19,6 @@ In order to setup this behavior go to Site Settings > Search Settings and select
 
 ![image](https://user-images.githubusercontent.com/11289124/27691505-e492610e-5cec-11e7-9e9e-419f1dfc7602.png)
 ![image](https://user-images.githubusercontent.com/11289124/27691336-63c413ec-5cec-11e7-91b6-a563d4b1869e.png)
+![image](https://user-images.githubusercontent.com/11289124/27689789-05a3c5ae-5ce8-11e7-9e69-bc4bf4df9f81.png)
+![image](https://user-images.githubusercontent.com/11289124/27691242-2337d23c-5cec-11e7-8d87-78de60402ece.png)
+
