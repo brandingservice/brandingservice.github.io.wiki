@@ -15,6 +15,8 @@ Before you start branding consider selecting [[suitable development|Development 
 
 6. Package what you developed: [[Packaging Look and Feel]].
 
+7. Deploy the package on the destination environment: [[Branding Deployment]]
+
 
 [[Branding Additional Elements]]
 
