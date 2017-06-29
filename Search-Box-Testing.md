@@ -24,4 +24,7 @@ In order to setup this behavior go to Site Settings > Search Settings and select
 
 ![image](https://user-images.githubusercontent.com/11289124/27692371-3391c6d0-5cef-11e7-9fc3-f25f61362f09.png)
 
-### List search box
+### List Search Box
+You can find and test this special search box in any SharePoint on premise list:
+
+![image](https://user-images.githubusercontent.com/11289124/27692709-10c0d5f0-5cf0-11e7-9ad0-490d18dbb20c.png)
