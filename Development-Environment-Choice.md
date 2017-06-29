@@ -6,10 +6,9 @@ Here are some factors should be considered in terms of the aforementioned challe
 3. Page content: not only does customer expect branding of standard SharePoint overall style but they can often expect you styling internal content of pages and web parts. It might be good idea to check what content customer demands to be styled and copy it to your site.
 
 There are different options to consider before you start branding development.
-The disadvantage of this solution is that it won't be possible to install any farm solution onto provided site, so if customer wants you to style one of web parts that belong to farm solution, you will have to [[mock them]] on your sandbox page.
 ### Requesting from Customer or Project Manager
 Ideally, any system, regardless of whether it is a collaboration portal or customer interaction management system, should have a procedure for establishing development environment. This is rarely the case from my experience, but it might be worthwhile asking customer or a project manager if it is possible to create a copy of the system where you can carry out your development and debugging activity.
 ### Build a Development Environment by Your Own
 Another approach is to take the responsibility for your development environment on yourself and find a few virtual servers, install appropriate version of the SharePoint, configure it as a farm and so on. This approach is quite popular nowadays and it might be the most complex one for you. Perhaps that is why you can find countless articles in the internet describing this process, one of which is published by Microsoft: https://dev.office.com/sharepoint/docs/general-development/set-up-a-general-development-environment-for-sharepoint. However, overall cost of owning such a server will be considerable taking into account renting Azure machine, your labor to install and sustain it, working with different combinations of languages and SharePoint versions, etc.
 ### Rent Hosted SharePoint Sites
-[[Adding Content Editor Web Part]]
+The disadvantage of this solution is that it won't be possible to install any farm solution onto provided site, so if customer wants you to style one of web parts that belong to farm solution, you will have to [[mock them|Adding Content Editor Web Part]] on your sandbox page.
