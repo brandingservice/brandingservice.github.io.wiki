@@ -1,1 +1,1 @@
-This manual is in development. Come again soon to discover more.
+This article is in development. Come again soon to discover more. Meanwhile, please consider other packaging options.
