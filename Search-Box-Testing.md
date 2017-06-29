@@ -22,5 +22,5 @@ This kind of behavior assumes that search box only shows the text edit box and s
 #### Search Box Settings
 In order to setup this behavior go to Site Settings > Search Settings and select the option you need to test:
 
-![image](https://user-images.githubusercontent.com/11289124/27691242-2337d23c-5cec-11e7-8d87-78de60402ece.png)
+![image](https://user-images.githubusercontent.com/11289124/27692371-3391c6d0-5cef-11e7-9fc3-f25f61362f09.png)
 
