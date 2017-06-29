@@ -49,4 +49,4 @@ Try to switch from Browse to any other tab and back
 ## Page with different language texts
 
 # Next Steps
-After you have verified a desirable level of branding you can package it and deliver to your customer or deploy on stage or production environment.
+After you have verified a desirable level of branding you can [[package it|Packaging Look and Feel]] and deliver to your customer or deploy on stage or production environment.
