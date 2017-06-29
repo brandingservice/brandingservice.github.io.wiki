@@ -14,12 +14,12 @@ Try to switch from Browse to any other tab and back
 * different types of page
 * common pages
 + list form
-** [[search centers|Search Center Pages Testing]]
-** blog
-** site settings page
-** calendar view
-** task list
-** discussions list
++ [[search centers|Search Center Pages Testing]]
++ blog
++ site settings page
++ calendar view
++ task list
++ discussions list
 * common web parts
 ** news web part
 
