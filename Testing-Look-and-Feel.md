@@ -1,4 +1,4 @@
-Of course there can be no comprehensive guide for branding testing since set of elements varies per system. However, after overall look at the result you got and after verifying that certain pages look like they should, you may want to check that standard SharePoint elements were not affected by your customizations.
+Of course there cannot be a comprehensive guide for branding testing since set of elements varies per system. However, after overall look at the result you got and after verifying that certain pages look like they should, you may want to check that standard SharePoint elements were not affected by your customizations.
 Here is the list of what usually forgotten to verify before developers commit their code. There is not specific sequence of testing your branding so feel free to apply following tests in any order:
 
 * [[site settings popup menu|Site Settings Popup Menu Testing]]
