@@ -1,3 +1,6 @@
+### Appropriate branding development environment
+Before you start branding consider selecting [[suitable development|Development Environment Choice]] environment for your task.
+
 ### Use our branding services to develop look and feel like a pro
 
 1. Get your own project environment: [[Getting New Environment]].
