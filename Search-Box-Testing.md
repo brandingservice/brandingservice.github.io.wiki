@@ -1,4 +1,4 @@
-There are at least four places on SharePoint sites where users can encounter search box. Each of them may have different HTML layout and different CSS context so all of them should be tested independently.
+There are at least four places on SharePoint sites where users can encounter search box. Each of them may have different HTML layout and different CSS context so all of them should be tested independently. This article is only applicable to classic SharePoint Online, SharePoint 2016 and SharePoint 2013. The recommendations regarding branding and testing modern SharePoint Online pages will be developed later.
 ### Common Search Box
 This element might look the easiest for testing because you can encounter it on almost each SharePoint page in top right corner:
 
