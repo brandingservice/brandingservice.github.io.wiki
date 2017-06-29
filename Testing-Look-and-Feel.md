@@ -8,6 +8,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 * [[page editing mode|Page Editing Mode Testing]]
 * [[focus on content mode|Focus on Content Mode Testing]]
 * switching ribbon tabs
+
 Try to switch from Browse to any other tab and back
 * [[global menu|Global Menu Testing]]
 * [[search box|Search Box Testing]]
