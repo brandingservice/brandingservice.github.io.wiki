@@ -1,4 +1,4 @@
-There are at least four places on SharePoint sites where users can encounter search box.
+There are at least four places on SharePoint sites where users can encounter search box. Each of them may have different HTML layout and different CSS context so all of them should be tested independently.
 ### Common Search Box
 This element might look the easiest for testing because you can encounter it on almost each SharePoint page in top right corner:
 
@@ -24,3 +24,4 @@ In order to setup this behavior go to Site Settings > Search Settings and select
 
 ![image](https://user-images.githubusercontent.com/11289124/27692371-3391c6d0-5cef-11e7-9fc3-f25f61362f09.png)
 
+### List search box
