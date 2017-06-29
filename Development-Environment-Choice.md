@@ -3,11 +3,12 @@ Before you can develop and debug any branding artefact you need to establish a d
 Here are some factors should be considered in terms of the aforementioned challenge
 1. Site language and localization: it will be quite impossible to develop decent look and feel for Arabic site if you have Danish one that you use for verification your development.
 2. SharePoint version: be it SharePoint Online, SharePoint 2016 or SharePoint 2013, you should use corresponding version in your development site so that branding looks in production exactly as you developed it in your sandbox.
-3. Page content: not only does customer expect branding of standard SharePoint overall style but they can often expect you styling internal content of pages and web parts. It might be good idea to check what 
-
+3. Page content: not only does customer expect branding of standard SharePoint overall style but they can often expect you styling internal content of pages and web parts. It might be good idea to check what content customer demands to be styled and copy it to your site.
 
 There are different options to consider before you start branding development.
 
 ### Requesting from Customer or Project Manager
-
-Establish your own environment.
+Ideally, any system whether it is a collaboration portal or customer interaction management system, should have a procedure for establishing development environment. This is rarely the case from my experience, but it might be worthwhile asking customer or a project manager if it is possible to create a copy of the system where you can carry out your development and debugging activity.
+### Build a Development Environment by Your Own
+Another approach is to take the responsibility for your development environment on yourself and find a few virtual servers, install appropriate version of the SharePoint, configure it as a farm and so on. This approach is quite popular nowadays and it might be the most complex one for you. Perhaps that is why you can find countless articles in the internet describing this process, one of which is published by Microsoft: https://dev.office.com/sharepoint/docs/general-development/set-up-a-general-development-environment-for-sharepoint. However, overall cost of owning such a server will be considerable taking into account renting Azure machine, your labor to install and sustain it, working with different combinations of languages and SharePoint versions, etc.
+### Rent Hosted SharePoint Sites
