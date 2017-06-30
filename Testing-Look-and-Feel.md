@@ -24,6 +24,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 * common web parts
   * news web part
 * dialogs
+* notifications
 * relatively rarely used pages
   * list views with metadata filtration
   * list views with tree view
