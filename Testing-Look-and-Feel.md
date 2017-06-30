@@ -9,8 +9,6 @@ Here is the list of what usually forgotten to verify before developers commit th
 * switching ribbon tabs: Try to switch from Browse to any other tab and back
 * [[global menu|Global Menu Testing]]
 * [[search box|Search Box Testing]]
-* different types of page
-* [[page editing mode|Page Editing Mode Testing]]
 * common pages
   * list view
   * list form
@@ -20,6 +18,8 @@ Here is the list of what usually forgotten to verify before developers commit th
   * calendar view
   * task list
   * discussions list
+  * different types of page
+  * [[page editing mode|Page Editing Mode Testing]]
 * common web parts
   * news web part
 * dialogs
