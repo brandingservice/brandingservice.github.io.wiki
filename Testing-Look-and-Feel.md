@@ -8,7 +8,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 * [[help popup menu|Help Popup Menu Testing]]
 * [[personal menu|Personal Menu Testing]]
 * [[focus on content mode|Focus on Content Mode Testing]]
-* switching ribbon tabs: Try to switch from Browse to any other tab and back
+* [[ribbon|Ribbon Testing]]
 * [[global menu|Global Menu Testing]]
 * [[search box|Search Box Testing]]
 * common pages
