@@ -19,6 +19,7 @@ Here is the list of what usually forgotten to verify before developers commit th
   * task list
   * discussions list
   * different types of page
+  * [[wiki pages|Wiki Pages Testing]]
   * [[page editing mode|Page Editing Mode Testing]]
 * common web parts
   * news web part
