@@ -42,6 +42,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 
 ### SharePoint Online Modern Experience
 * [[site settings popup menu|Site Settings Popup Menu Testing]]
+this part is to be developed
 
 ### Next Steps
 After you have verified a desirable level of branding you can [[package it|Packaging Look and Feel]] and deliver to your customer or deploy on stage or production environment.
