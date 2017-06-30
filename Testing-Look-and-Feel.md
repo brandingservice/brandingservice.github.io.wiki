@@ -1,3 +1,5 @@
+Probably the least what you want your customer to think about you is that you are a dilettante. I therefore recommend you that you professionally test what you developed before shipping to your client.
+
 Of course there cannot be a comprehensive guide for branding testing since set of elements varies per system. However, after overall look at the result you got and after verifying that certain pages look like they should, you may want to check that standard SharePoint elements were not affected by your customizations.
 Here is the list of what usually forgotten to verify before developers commit their code. There is not specific sequence of testing your branding so feel free to apply following tests in any order. Modern user experience is quite different from classic SharePoint usage, so test cases are also separated accordingly.
 
@@ -20,7 +22,6 @@ Here is the list of what usually forgotten to verify before developers commit th
   * discussions list
   * different types of page
   * [[wiki pages|Wiki Pages Testing]]
-  * [[page editing mode|Page Editing Mode Testing]]
 * common web parts
   * news web part
 * dialogs
@@ -28,9 +29,8 @@ Here is the list of what usually forgotten to verify before developers commit th
 * relatively rarely used pages
   * list views with metadata filtration
   * list views with tree view
-  * change look and feel
-
-
+  * change look and feel page
+  * [[web part pages|Web Part Pages Testing]]
 * Extreme Testing Scenarios
   * Page with long vertical content
   * Page with long horizontal content
