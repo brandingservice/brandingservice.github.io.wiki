@@ -1,1 +1,1 @@
-If you have noticed a mistake in the documentation, it would be appreciated if you could report about it using [Issues](https://github.com/brandingservice/brandingservice.github.io/issues) chapter of this project.
+If you have noticed a mistake in the documentation, or if you have any suggestion, it would be appreciated if you could let us know about it using [Issues](https://github.com/brandingservice/brandingservice.github.io/issues) chapter of this project.
