@@ -12,6 +12,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 * [[global menu|Global Menu Testing]]
 * [[search box|Search Box Testing]]
 * common pages
+  * [[list pages|List Pges Testing]]
   * [[task list|Task List Testing]]
   * [[custom list view|Custom List View Testing]]
   * [[list form|List Form Testing]]
