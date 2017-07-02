@@ -21,6 +21,9 @@ Check search results.
 Pay attention to the tabs appeared:
 ![image](https://user-images.githubusercontent.com/11289124/27769658-a5c23b78-5f37-11e7-953b-b10dd77c924c.png)
 
-Type "John" in the search box and tap on the People tab.
+Type "Boston" in the search box and tap on the People tab. Check that the results look appropriately:
+
+![image](https://user-images.githubusercontent.com/11289124/27772354-eac5faee-5f68-11e7-9983-d52090ad72d9.png)
+
 
 [[<< Back to Testing Look and Feel|Testing Look and Feel]]
