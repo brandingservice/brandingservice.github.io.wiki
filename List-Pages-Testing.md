@@ -1,5 +1,7 @@
 ### List View
-Open list and 
+Open list and check how a list view and its columns look:
+![image](https://user-images.githubusercontent.com/11289124/27769464-348afb20-5f32-11e7-8e7f-a9989d0e83bb.png)
+
 ### List Form
 In list view click "New Item" and check how column controls look:
 
