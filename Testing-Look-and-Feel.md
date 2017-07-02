@@ -32,12 +32,14 @@ Here is the list of what usually forgotten to verify before developers commit th
   * change look and feel page
   * [[web part pages|Web Part Pages Testing]]
 * Extreme Testing Scenarios
-  * Page with long vertical content
-  * Page with long horizontal content
-  * Page with deep nesting, long breadcrumb
+  * Page with huge content height
+  * Page with small content height
+  * Page with huge content width
+  * Page with small content width
+  * Page with deep folder nesting
+  * Page with long folder name
   * Page with long quicklaunch
   * Page with different language texts
-  * Page with short content
 
 ### SharePoint Online Modern Experience
 * [[site settings popup menu|Site Settings Popup Menu Testing]]
