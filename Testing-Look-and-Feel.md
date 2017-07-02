@@ -12,6 +12,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 * [[global menu|Global Menu Testing]]
 * [[search box|Search Box Testing]]
 * common pages
+  * [[wiki pages|Wiki Pages Testing]]
   * [[list pages|List Pages Testing]]
   * [[task list|Task List Testing]]
   * [[search results|Search Result Pages Testing]]
@@ -21,7 +22,6 @@ Here is the list of what usually forgotten to verify before developers commit th
   * calendar view
   * discussions list
   * different types of page
-  * [[wiki pages|Wiki Pages Testing]]
 * common web parts
   * news web part
 * dialogs
