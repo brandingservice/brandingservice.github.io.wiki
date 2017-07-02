@@ -14,7 +14,7 @@ Here is the list of what usually forgotten to verify before developers commit th
 * common pages
   * [[list pages|List Pages Testing]]
   * [[task list|Task List Testing]]
-  * [[search centers|Search Center Pages Testing]]
+  * [[search results|Search Result Pages Testing]]
   * promoted links
   * blog
   * site settings page
